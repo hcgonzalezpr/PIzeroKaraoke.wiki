@@ -1,25 +1,27 @@
 
-Under /boot/cmdline.txt add the following entries to improve your PizeroKaraoke performance.
+### /boot/cmdline.txt  tweaks
 
 **Disables screen from going blank after a few minutes**
 
-consoleblank=0
+* consoleblank=0
 
 **Disables blinking cursor on screen**
 
-vt.global_cursor_default=0
+* vt.global_cursor_default=0
 
 
 
+***
 
 
-Under /boot/cmdline.txt add the following entries to improve your PizeroKaraoke performance.
 
-** Sets the Pi framebuffer to CDG native resolution freeing VLC from having to scale images **
+### /boot/cmdline.txt tweaks
 
-framebuffer_width=288
-framebuffer_height=192
+**Sets the Pi framebuffer to CDG native resolution freeing VLC from having to scale images**
 
-** Disable raspberry internal audio if using external usb card **
+* framebuffer_width=288
+* framebuffer_height=192
 
-dtparam=audio=on
+**Disable raspberry internal audio if using external usb card**
+
+* dtparam=audio=on
